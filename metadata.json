@@ -1,0 +1,6 @@
+{
+  "name": "CEKAT-MTBS",
+  "description": "Alat bantu klinis mobile-first untuk klasifikasi algoritma dan tatalaksana MTBS anak sakit usia 2 bulan sampai 5 tahun secara offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
